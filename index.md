@@ -1,3 +1,7 @@
+---
+image: https://yamiacat.github.io/mystery-jukebox/kitty.jpg
+---
+
 # THE MYSTERY JUKEBOX 4.0
 
 ![](kitty.jpg "kitty")
