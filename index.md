@@ -1,5 +1,7 @@
 # THE MYSTERY JUKEBOX 4.0
 
+![](kitty.jpg "kitty")
+
 ## THE RULES
 
 ##### HOW IT WORKS
