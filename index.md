@@ -99,3 +99,5 @@ A screen like this will appear. Click on "Copy link". Your clipboard will copy i
 **Remember to allow the thumbnail to form fully before you hit "post"** .
 
 ![](img5.jpg "img5")
+
+<meta property="og:image" content="kitty.jpg" />
