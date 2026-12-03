@@ -14,7 +14,7 @@ image: https://yamiacat.github.io/mystery-jukebox/kitty.jpg
 
 **Who can join in?** Anyone who likes and chats with their fellow Jukeboxers. If you simply want to add tracks you like, there are plenty of other music sharing accounts where you can do this, so please DON'T. This is NOT what the Jukebox is about.
 
-**So how do I join in?** It may seem impossible since we are already a well established community. In truth, it's only as difficult as seeing a track or two that you love and reaching out to say why. You may be surprised by the result. The Jukebox is a bit like a sewing circle (well, actually a lot like one), or the best book group you ever attended (and I've attended more than my fair share that that involved some truly clueless, smug, opinionated man), or (more relevantly) a community choir that listens to each other as they sing - and ends up so much richer for it.
+**So how do I join in?** It may seem impossible since we are already a well established community. In truth, it's only as difficult as seeing a track or two that you love and reaching out to say why. You may be surprised by the result. The Jukebox is a bit like a sewing circle (well, actually a lot like one), or the best book group you ever attended (and I've attended more than my fair share that that involved some truly clueless, smug, opinionated men), or (more relevantly) a community choir that listens to each other as they sing - and ends up so much richer for it.
 
 **Each week Kitty or one of the hosts chooses EITHER keywords OR a topic**. They'll let you know which.
 
@@ -44,9 +44,9 @@ If it's a **topic week** (for example "transport"), only then can you choose any
 
 **\- Lastly add the video clip from YouTube (instructions below). L****et the thumbnail form fully before you post it**
 
-Here's a perfect example of how to set out a token from Norma Roberts; you can see how simple it is:
+Here's a perfect example of how to set out a token from Libation Legacy; you can see how simple it is:
 
-![](img1.jpg "img1")
+![](example.jpg "example")
 
 ##### PLEASE DO...
 
